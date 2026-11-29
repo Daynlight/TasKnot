@@ -1,0 +1,11 @@
+## Privates
+.env
+scripts/
+
+## Vim
+*.swp
+*.swo
+*.swn
+~*
+*~
+

@@ -60,22 +60,23 @@ Open Source todo application for indywidual userser and companies. That focuses 
 
 ## TODO
 
-<details open>
+<details>
 <summary>Iteration 1. <b>Users</b></summary>
 
 - [x] Login/Register User
-- [ ] Teams And Roles
-- [ ] Assing User in team to task
+- [x] Teams And Roles
+- [x] Assing User in team to task
 
 </details>
 
 
-<details>
+<details open>
 <summary>Iteration 2. <b>Tasks</b></summary>
 
+- [x] Create tasks
 - [ ] Task Operations
 - [ ] Task Deadlines
-- [ ] Task Assignments
+- [x] Task Assignments
 
 </detials>
 
